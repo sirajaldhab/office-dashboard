@@ -1,0 +1,14 @@
+{
+  "name": "aldhab-electron",
+  "version": "0.1.0",
+  "main": "main.js",
+  "private": true,
+  "scripts": {
+    "start": "cross-env ELECTRON_START_URL=http://localhost:5173 electron .",
+    "start:dist": "electron ."
+  },
+  "devDependencies": {
+    "cross-env": "^7.0.3",
+    "electron": "^32.1.2"
+  }
+}

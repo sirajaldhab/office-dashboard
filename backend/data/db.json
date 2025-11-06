@@ -1,0 +1,171 @@
+{
+  "users": [
+    {
+      "id": "81e8f45a-9b7b-4a0a-824f-300821ce0cb6",
+      "name": "Admin",
+      "email": "admin@company.com",
+      "role": "ADMIN",
+      "active": true,
+      "approved": true,
+      "password": "$2a$10$CybQOhcyeWGLLd9ZD7Wl3ORLQ7vy3g/Mp14ygJi.VQKR8JTMRnKKG"
+    },
+    {
+      "id": "b7edfc5c-509d-45c9-b052-7e534648b6ae",
+      "name": "Siraj",
+      "email": "sirajaldhab@gmail.com",
+      "role": "ADMIN",
+      "active": true,
+      "approved": true,
+      "password": "$2a$10$SeVConCKqbDrc4mlHYZpxOuGskGlvDdClpJn9y6A3Pk1mls72h7gG"
+    },
+    {
+      "id": "5899d8cd-a798-4726-9508-125f50cbf6bc",
+      "name": "aed",
+      "email": "mesiraj72@gmail.com",
+      "role": "EMPLOYEE",
+      "active": true,
+      "approved": true,
+      "password": "$2a$10$0OkJik2urDIpHa99eXmyYOo09bVJqLKHZCcLfxLC3V3r8Llb8clPK"
+    },
+    {
+      "id": "feb6a8b9-438c-4091-ab79-7b5992cf3594",
+      "name": "Acountant",
+      "email": "acountant@gmail.com",
+      "role": "ACCOUNTANT",
+      "active": true,
+      "approved": true,
+      "password": "$2a$10$28Mmhevc5oBYvCb.u0rb9uTW9OcQS0iAjkgz.eo.hCBEyvL/LVfW."
+    },
+    {
+      "id": "b010ace0-539f-41bb-aef1-f57ec20ac250",
+      "name": "Manager",
+      "email": "manager@aldhab",
+      "role": "MANAGER",
+      "active": true,
+      "approved": true,
+      "password": "$2a$10$RHUWxaBy1lI3lcLTc9yW8eDfldmVOQfjvVcsskagR8oy7UbYF9cQO"
+    },
+    {
+      "id": "71c36bae-1676-4d42-82f0-5e6a790645bf",
+      "name": "GM",
+      "email": "gm@gmail.com",
+      "role": "GM",
+      "active": true,
+      "approved": true,
+      "password": "$2a$10$zfrXoG7Yg4VfIz3Wv53J0uOjdnq6J/S1b.RWOSEag.lHPKZHGpMx2"
+    },
+    {
+      "id": "530cb50f-292f-40dd-ab92-ef77f290254a",
+      "name": "Super Admin",
+      "email": "sirajonlineae@gmail.com",
+      "role": "SUPER_ADMIN",
+      "active": true,
+      "approved": true
+    }
+  ],
+  "accountRequests": [],
+  "projects": [],
+  "expenses": [],
+  "incomes": [],
+  "activity": [],
+  "documents": {},
+  "appControl": {
+    "roles": {
+      "ADMIN": true,
+      "GM": true,
+      "ACCOUNTANT": true,
+      "MANAGER": true,
+      "EMPLOYEE": true
+    },
+    "serverStatus": "up",
+    "supportPhone": "+971 502998275",
+    "supportWhatsApp": "+971 502998275"
+  },
+  "otp": [
+    {
+      "email": "sirajonlineae@gmail.com",
+      "hash": "$2a$10$DPk8kqPUUg1d7mRllH8Qd.M6eUZjxb39Z4m.kFM54pULln7.1CKKS",
+      "exp": 1762370599070,
+      "purpose": "LOGIN",
+      "attempts": 0,
+      "created": 1762370299070
+    },
+    {
+      "email": "mesiraj72@gmail.com",
+      "hash": "$2a$10$qv6BNc7stQwnupdBg3UY9usTwEUAYkHDcwQDUPa9hExijqLWAlmWe",
+      "exp": 1762370702832,
+      "purpose": "SIGNUP",
+      "attempts": 0,
+      "created": 1762370402832
+    },
+    {
+      "email": "mesiraj72@gmail.com",
+      "hash": "$2a$10$Kyu.X/cAPMMYsgWwy.xawe9Kbl4OZLqBn767Ut8cS8n93ayVk0kWC",
+      "exp": 1762370716352,
+      "purpose": "LOGIN",
+      "attempts": 0,
+      "created": 1762370416352
+    },
+    {
+      "email": "sirajonlineae@gmail.com",
+      "hash": "$2a$10$z.txUxM8u/wLdiZnQo6mAeq6jVI/fWT5Pyn8pOk9coEukJU.dHG/O",
+      "exp": 1762371098989,
+      "purpose": "LOGIN",
+      "attempts": 0,
+      "created": 1762370798989
+    },
+    {
+      "email": "mesiraj72@gmail.com",
+      "hash": "$2a$10$ddcFZ4HgDyIWNH98tTeM.eKAd9YnHs4e/ZDSPIShfjSZTs0UlPrcq",
+      "exp": 1762371153833,
+      "purpose": "LOGIN",
+      "attempts": 0,
+      "created": 1762370853833
+    },
+    {
+      "email": "mesiraj72@gmail.com",
+      "hash": "$2a$10$hKRXBVxIMMXb515jZDo3S.cfRM0RWFrtkDH.ueAz2FvF/CPz7RuaO",
+      "exp": 1762371183778,
+      "purpose": "SIGNUP",
+      "attempts": 0,
+      "created": 1762370883778
+    },
+    {
+      "email": "sirajonlineae@gmail.com",
+      "hash": "$2a$10$NLRmNDc7u7V71KYmXOvMleX8RtfGobssGQ6cHfRnEIFNWk1Sn7agi",
+      "exp": 1762372523363,
+      "purpose": "LOGIN",
+      "attempts": 0,
+      "created": 1762372223363
+    },
+    {
+      "email": "sirajonlineae@gmail.com",
+      "hash": "$2a$10$Hcq3bcD5ZED3r.peFrfg/edm857eutewn1OF.jOCuV7EzcmakcJD6",
+      "exp": 1762372611585,
+      "purpose": "LOGIN",
+      "attempts": 0,
+      "created": 1762372311585
+    },
+    {
+      "email": "sirajonlineae@gmail.com",
+      "hash": "$2a$10$o0uB6RPcdEQmmpDk7VFi.OXwBZyEOmh37e1nmxNx7I481CTXOnRZu",
+      "exp": 1762372691567,
+      "purpose": "LOGIN",
+      "attempts": 0,
+      "created": 1762372391567
+    }
+  ],
+  "refreshTokens": [
+    {
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI1MzBjYjUwZi0yOTJmLTQwZGQtYWI5Mi1lZjc3ZjI5MDI1NGEiLCJyb2xlIjoiU1VQRVJfQURNSU4iLCJpYXQiOjE3NjIzNzI3MDYsImV4cCI6MTc2NDk2NDcwNn0.FwcSJLC9awNE8aV1Q4RQNhSBlpiW2Vmop9xz6bmfDQE",
+      "userId": "530cb50f-292f-40dd-ab92-ef77f290254a",
+      "exp": 1764964706816
+    },
+    {
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI1MzBjYjUwZi0yOTJmLTQwZGQtYWI5Mi1lZjc3ZjI5MDI1NGEiLCJyb2xlIjoiU1VQRVJfQURNSU4iLCJpYXQiOjE3NjIzODAzOTgsImV4cCI6MTc2NDk3MjM5OH0.TWNevy0ODteCkTXwsRflZSKD74g-iBrPxC0bb2MIKnw",
+      "userId": "530cb50f-292f-40dd-ab92-ef77f290254a",
+      "exp": 1764972398026
+    }
+  ],
+  "materials": {}
+}
