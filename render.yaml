@@ -1,0 +1,47 @@
+services:
+  - name: office-backend
+    type: web
+    env: node
+    plan: free
+    buildCommand: |
+      cd backend && npm ci
+    startCommand: |
+      cd backend && node src/server.js
+    envVars:
+      - key: NODE_VERSION
+        value: 18
+      - key: NODE_ENV
+        value: production
+      # Optional: restrict CORS to the frontend URL; can be updated after the first deploy
+      - key: FRONTEND_ORIGIN
+        fromService:
+          type: static_site
+          name: office-frontend
+          property: url
+      # Optional: enable cookie secure in production if using cookies
+      - key: COOKIE_SECURE
+        value: "true"
+
+  - name: office-frontend
+    type: static_site
+    plan: free
+    envVars:
+      # BACKEND_URL will be the public URL of the backend (e.g., https://office-backend.onrender.com/api)
+      - key: BACKEND_URL
+        fromService:
+          type: web
+          name: office-backend
+          property: url
+    buildCommand: |
+      cd frontend-react
+      npm ci
+      export API_BASE="$BACKEND_URL/api"
+      echo "Using API_BASE=$API_BASE"
+      sed -i "s|http://localhost:3000/api|$API_BASE|g" src/api.js || true
+      npm run build
+    publishPath: frontend-react/dist
+    routes:
+      # SPA fallback so client-side routing works on reload
+      - type: rewrite
+        source: /*
+        destination: /index.html
